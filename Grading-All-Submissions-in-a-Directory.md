@@ -10,9 +10,9 @@ This will grade every file in the specified directory and write the results to a
 
 All of the output that would normally be printed to `stdout` is in these files. The following is what is seen in `stdout`:  
 ```
-Grading: args_test_no_compile.c, outputting to: dir_test/args_test_no_compile.c.txt
-Grading: args_test_segfault.c, outputting to: dir_test/args_test_segfault.c.txt
-Grading: args_test_wrong.c, outputting to: dir_test/args_test_wrong.c.txt
-Grading: args_test.c, outputting to: dir_test/args_test.c.txt
+Grading: args_test_no_compile.c, outputting to: dir_test/args_test_no_compile.result.txt
+Grading: args_test_segfault.c, outputting to: dir_test/args_test_segfault.result.txt
+Grading: args_test_wrong.c, outputting to: dir_test/args_test_wrong.result.txt
+Grading: args_test.c, outputting to: dir_test/args_test.result.txt
 ```  
 This could be useful if you have a directory of student submission where submissions are a username or PID.
