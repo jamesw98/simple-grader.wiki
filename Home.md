@@ -1,1 +1,13 @@
-This wiki will cover the supported usecases for this system.
+This wiki will cover the supported usecases for this system.    
+
+***
+
+[Commandline Arguments](https://github.com/jamesw98/simple-grader/wiki/Commandline-Arguments) - if a submission requires arguments to be passed in via the command line  
+  
+[Compiler Flags](https://github.com/jamesw98/simple-grader/wiki/Compiler-Flags) - for submissions that need certain flags for compilation  
+
+[Compressed Submissions](https://github.com/jamesw98/simple-grader/wiki/Compressed-Submissions) - submissions in `.zip` or `.tar` formats  
+
+[Grading Submissions in a Directory](https://github.com/jamesw98/simple-grader/wiki/Grading-All-Submissions-in-a-Directory) - if you have a directory full of student submissions, this can grade all of them  
+
+[Bad Submissions](https://github.com/jamesw98/simple-grader/wiki/Submissions-That-Crash-or-Don't-Compile) - for submissions that don't compile or crash upon running
