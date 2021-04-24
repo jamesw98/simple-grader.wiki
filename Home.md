@@ -1,6 +1,8 @@
 This wiki will cover the supported usecases for this system.    
 
 ***
+[Simple Example](https://github.com/jamesw98/simple-grader/wiki/Simple-Example) - a simple example of grading one submission  
+
 
 [Commandline Arguments](https://github.com/jamesw98/simple-grader/wiki/Commandline-Arguments) - if a submission requires arguments to be passed in via the command line  
   
