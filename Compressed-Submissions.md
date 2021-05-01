@@ -17,4 +17,5 @@ The grader can also take `.tar` and `.zip` compressed files as submissions. The 
     }
 }
 ```
-This would work for both `.tar` and `.zip` submissions.
+This would work for both `.tar` and `.zip` submissions.   
+The files that are taken out of the compressed submission are placed in a temp folder that is created and removed during grading. 
