@@ -15,3 +15,5 @@ This wiki will cover the supported usecases for this system.
 [Grading Submissions in a Directory](https://github.com/jamesw98/simple-grader/wiki/Grading-All-Submissions-in-a-Directory) - if you have a directory full of student submissions, this can grade all of them  
 
 [Bad Submissions](https://github.com/jamesw98/simple-grader/wiki/Submissions-That-Crash-or-Don't-Compile) - for submissions that don't compile or crash upon running
+  
+[Randomizing Input](https://github.com/jamesw98/simple-grader/wiki/Using-a-Input-Generator-and-Reference-Solution) - want to randomize input for a student submission? Here's how you can do it!
