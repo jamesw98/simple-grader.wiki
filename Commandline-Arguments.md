@@ -1,4 +1,4 @@
-The the student submission expects commandline arguments, the grader can handle that.
+If the student submission expects commandline arguments, the grader can handle that.
 To pass arguments you can simple add the `args` key to each test in the json file. Here is an example:  
 (in this example, the input file is also the filename that is being passed to the student submission, this is the case with a lot of my test json files)
 ```json
