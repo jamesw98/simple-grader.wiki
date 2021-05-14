@@ -19,7 +19,7 @@ Start by writing a JSON file with info on grading, here is a simple template (`e
 ```
 This file has the minimum required data if the program you are grading takes input from a file, whose name is passed in `stdin` (currently the only supported means of input). This specific test json was written for the `examples/string_fun_*.py` files, which are in this repo. These files output to `stdout`, so the grader captures that and compares the output to the file `examples/exp_output_1.txt`. Run the grader with a command formatted like this:  
 ```
-./grader.py <json file name> <student source code>
+./grader.py <student source code> <json file name> 
 ```  
 Output looks like this, depending on if you run the correct or wrong string fun file:  
 **Correct**
